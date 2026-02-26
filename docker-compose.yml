@@ -1,0 +1,15 @@
+services:
+  finpilot:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - finpilot_data:/data
+      - ./.env:/app/backend/.env:ro
+    environment:
+      - DEBUG=false
+    restart: unless-stopped
+
+volumes:
+  finpilot_data:
+    driver: local

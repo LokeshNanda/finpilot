@@ -1,0 +1,63 @@
+# FinPilot default categorization rules
+# Higher priority = checked first. Pattern is case-insensitive substring/regex match.
+
+rules:
+  - pattern: "SALARY|SAL CR|SALARY CREDIT|SAL/"
+    category: "income"
+    subcategory: "salary"
+    priority: 100
+
+  - pattern: "EMI|ECS DEBIT|NACH DEBIT|LOAN EMI"
+    category: "emi"
+    subcategory: "loan"
+    priority: 95
+
+  - pattern: "SWIGGY|ZOMATO|UBER EATS|DUNZO"
+    category: "food"
+    subcategory: "delivery"
+    priority: 90
+
+  - pattern: "BIGBASKET|GROFERS|BLINKIT|DMART|MORE SUPERMARKET"
+    category: "groceries"
+    subcategory: "supermarket"
+    priority: 85
+
+  - pattern: "ELECTRICITY|TATA POWER|ADANI|BSES|MSEB"
+    category: "utilities"
+    subcategory: "electricity"
+    priority: 85
+
+  - pattern: "SIP|MUTUAL FUND|NPS|PPF|EPF|INVESTMENT"
+    category: "investment"
+    subcategory: "sip"
+    priority: 90
+
+  - pattern: "UPI/"
+    category: "upi"
+    subcategory: "transfer"
+    priority: 70
+
+  - pattern: "ATM|CASH WITHDRAWAL|CASH WD"
+    category: "atm"
+    subcategory: "withdrawal"
+    priority: 85
+
+  - pattern: "BPPY CC PAYMENT|CC PAYMENT|CREDIT CARD PAYMENT"
+    category: "transfer"
+    subcategory: "cc_payment"
+    priority: 92
+
+  - pattern: "NEFT|IMPS|RTGS|TRANSFER"
+    category: "transfer"
+    subcategory: "bank_transfer"
+    priority: 75
+
+  - pattern: "NETFLIX|PRIME|SPOTIFY|YOUTUBE"
+    category: "entertainment"
+    subcategory: "subscription"
+    priority: 80
+
+  - pattern: "PETROL|DIESEL|HPCL|IOCL|BPCL"
+    category: "transport"
+    subcategory: "fuel"
+    priority: 85

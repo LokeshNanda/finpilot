@@ -1,0 +1,11 @@
+HDFC BANK
+Account Statement
+Account Number: XXXX1234
+Period: 01/01/2024 - 31/01/2024
+
+Date        | Narration                    | Value Date | Debit      | Credit     | Balance
+01/01/2024  | SALARY CR-ABC CORP           | 01/01/2024 |            | 1,50,000.00| 2,50,000.00
+05/01/2024  | UPI/SWIGGY/9876543210        | 05/01/2024 | 450.00     |            | 2,49,550.00
+10/01/2024  | ECS DEBIT-HDFC HOME LOAN     | 10/01/2024 | 45,000.00  |            | 2,04,550.00
+15/01/2024  | NEFT CR-FROM XYZ LTD         | 15/01/2024 |            | 25,000.00  | 2,29,550.00
+20/01/2024  | NEFT DR-TO FRIEND            | 20/01/2024 | 10,000.00  |            | 2,19,550.00
